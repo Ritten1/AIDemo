@@ -1,0 +1,10 @@
+{
+  "javascript.validate.enable": true,
+  "typescript.validate.enable": true,
+  "typescript.tsdk": "web/node_modules/typescript/lib",
+  "eslint.enable": true,
+  "eslint.validate": ["typescript", "typescriptreact"],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  }
+}

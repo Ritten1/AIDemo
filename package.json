@@ -1,0 +1,14 @@
+{
+  "name": "ai-demo-root",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n web,server -c blue,green \"pnpm -C web dev\" \"pnpm -C server dev\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "prettier": "^3.5.3"
+  },
+  "packageManager": "pnpm@10.33.0"
+}
